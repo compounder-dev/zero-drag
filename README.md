@@ -35,8 +35,8 @@ Shorten the distance between a hypothesis and the evidence that can destroy it. 
 ### 03 · Race the Bare Model
 You do not run everything twice in daily work. **Once per new checkpoint**, take a handful of real tasks and race your full setup against the bare model holding only the objective, invariants, and instruments. Delete whatever no longer beats its own absence. One small race every quarter cuts token burn, latency, and complexity on every run that follows.
 
-### 04 · Fork Uncertainty
-Don't copy human org charts into agent swarms. Use one agent when the path is clear. Spend parallel intelligence only where genuine uncertainty can change the outcome—and dissolve the swarm the moment evidence settles it. When you want a second frontier model to challenge an approach, give it the raw problem and evidence *unbriefed* first, let it form its own solution, then compare.
+### 04 · Scale the Swarm, Not the Bureaucracy
+Long solo runs lock into local minima; well-structured swarms scale superlinearly. Run fleets, evolutionary islands, clean-context relays that wipe stale transcripts and inherit only the best working artifact, unbriefed challengers that attack from first principles, and jigsaw groups that compose verified pieces into a whole. Never cap parallelism—kill coordination drag. Synchronize agents through commits, benchmarks, and immutable evaluators, never managers and prose status meetings.
 
 ### 05 · Invent Away the Work
 When the same friction keeps returning on the hundredth run, stop patching around it and question the primitive beneath it. Sometimes the right move is deleting six services; sometimes it's inventing the database or runtime primitive that erases an entire category of work for every future model and user.
@@ -82,7 +82,7 @@ Zero Drag ships no skill directory and no framework. If you want a minimal start
 ```markdown
 Own the outcome through to verified reality. Preserve the user's intent and explicit boundaries. Take reversible decisions yourself. Confirm destructive actions and new spend.
 
-Seek the shortest path to evidence. When uncertainty matters, invite an independent attempt to prove you wrong.
+Seek the shortest path to evidence. Break solo lock-in with clean-context relays, parallel bets, or unbriefed challengers—synchronized through artifacts and scores, not chatter.
 
 Question inherited solutions. Invent primitives that eliminate recurring work. Pursue the physical limits of speed and simplicity across every surface.
 
